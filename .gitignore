@@ -1,0 +1,48 @@
+# Dependency Directories
+node_modules/
+jspm_packages/
+web_modules/
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+
+# Development Tools & IDEs
+# Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
+.factorypath
+
+# JetBrains / WebStorm
+.idea/
+
+# Operating System System Files
+Thumbs.db
+db
+Desktop.ini
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Production & Build Outputs
+dist/
+build/
+out/
+.npm
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing & Coverage
+coverage/
+.nyc_output/
+
+# WSL / Linux Specific Environments
+.fuse_hidden*
+.directory
