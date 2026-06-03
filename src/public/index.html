@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>XML ↔ JSON Converter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="toolbar">
+        <div class="toolbar-actions">
+          <button id="btnJsonToXml" class="control-btn">JSON → XML</button>
+          <button id="btnXmlToJson" class="control-btn">XML → JSON</button>
+        </div>
+        <input
+          id="rootTagInput"
+          class="root-input"
+          type="text"
+          placeholder="Custom XML root (optional)"
+          autocomplete="off"
+          aria-label="Custom XML root"
+        />
+      </div>
+
+      <div class="workspace">
+        <div class="editor-col">
+          <textarea
+            id="inputArea"
+            placeholder="Paste JSON or XML here…"
+            spellcheck="false"
+            autocomplete="off"
+          ></textarea>
+        </div>
+
+        <div class="editor-col output-col">
+          <div class="output-frame">
+            <textarea
+              id="outputArea"
+              readonly
+              placeholder="Converted output appears here…"
+              spellcheck="false"
+            ></textarea>
+            <button id="btnCopy" class="copy-icon" aria-label="Copy output">
+              <svg
+                viewBox="0 0 24 24"
+                width="18"
+                height="18"
+                aria-hidden="true"
+              >
+                <path
+                  d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <footer class="status-footer">
+        <span id="statusBar" class="status-text">Ready</span>
+      </footer>
+    </div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
